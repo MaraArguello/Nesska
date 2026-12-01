@@ -1,0 +1,129 @@
+
+.admin-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background: #f4f6f9;
+}
+
+.admin-login-card {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(30, 60, 90, 0.08);
+}
+
+.admin-volver {
+  border: none;
+  background: none;
+  color: #64748b;
+  cursor: pointer;
+  margin-bottom: 35px;
+  font-size: 14px;
+}
+
+.admin-login-logo {
+  color: #477faF;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-bottom: 10px;
+}
+
+.admin-login-etiqueta {
+  color: #477faf;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.admin-login-card h1 {
+  color: #263445;
+  font-size: 28px;
+  margin: 20px 0 8px;
+}
+
+.admin-login-descripcion {
+  color: #8792a0;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.admin-login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-login-card label {
+  color: #39485a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-login-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #dce2e9;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+}
+
+.admin-login-card input:focus {
+  border-color: #477faf;
+}
+
+.admin-password-contenedor {
+  position: relative;
+}
+
+.admin-mostrar-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: #477faf;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.admin-login-error {
+  color: #c0392b;
+  font-size: 13px;
+}
+
+.admin-login-boton {
+  margin-top: 15px;
+  padding: 15px;
+  background: #477faf;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.admin-login-boton:hover {
+  background: #35678f;
+}
+
+.admin-login-boton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-login-pie {
+  text-align: center;
+  color: #a0aab5;
+  font-size: 11px;
+  margin-top: 30px;
+}
